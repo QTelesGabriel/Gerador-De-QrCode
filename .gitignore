@@ -1,0 +1,16 @@
+# Ambientes Virtuais
+.venv/
+venv/
+env/
+
+# Arquivos Compilados do Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Arquivos de Variáveis de Ambiente
+.env
+
+# Pastas de Editores de Código (Opcional, mas recomendado)
+.vscode/
+.idea/
